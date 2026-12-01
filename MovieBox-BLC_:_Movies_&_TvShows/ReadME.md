@@ -1,4 +1,4 @@
-# Movie Box BLC: Where to Watch
+# Movie Box BLC: Movies & TV Shows
 
 Android Studio starter project using Kotlin, Jetpack Compose, OkHttp, and TMDB API v3.
 
