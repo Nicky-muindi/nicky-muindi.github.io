@@ -99,6 +99,10 @@
         .cta-section {
             text-align: center;
             margin-bottom: 60px;
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
         }
 
         .btn {
@@ -116,6 +120,16 @@
         .btn:hover {
             background: var(--primary-dark);
             transform: scale(1.05);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.85);
+            color: var(--primary-dark);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .btn-secondary:hover {
+            background: #ffffff;
         }
 
         footer {
@@ -155,8 +169,13 @@
         </div>
     </div>
 
+    <div class="cta-section">
+        <a href="../README.md" class="btn btn-secondary">Read Me</a>
+        <a href="../PRIVACY_POLICY.md" class="btn">Privacy Policy</a>
+    </div>
+
     <footer>
-        <p>&copy; 2026 Caller ID & Spam Blocker. All rights reserved. | <a href="../PRIVACY_POLICY.md">Privacy Policy</a></p>
+        <p>&copy; 2026 Caller ID & Spam Blocker. All rights reserved. | <a href="../PRIVACY_POLICY.md">Privacy Policy</a> | <a href="../README.md">Read Me</a></p>
     </footer>
 
 </body>
