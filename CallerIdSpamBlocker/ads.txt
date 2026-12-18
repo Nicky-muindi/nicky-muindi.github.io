@@ -1,0 +1,10 @@
+# ads.txt — Authorized Digital Sellers
+# Publisher: CallerIdSpamBlocker
+# Contact:   nicholasmuindi25@gmail.com
+# Website:   https://nicky-muindi.github.io/CallerIdSpamBlocker/
+# Updated:   2026-12-19
+#
+# Spec:      https://iabtechlab.com/ads-txt/
+# Docs:      https://support.google.com/admob/answer/9363762
+
+google.com, pub-7558834747051799, DIRECT, f08c47fec0942fa0
