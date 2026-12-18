@@ -1,6 +1,6 @@
 # Caller ID & Spam Blocker
 
-![App Banner](app/src/main/ic_launcher-playstore.png)
+![App Banner](assets/app-banner.png)
 
 A modern, high-performance Android application built with **Jetpack Compose**, **Room Database**, and **Material Design 3**. It offers real-time caller identification, advanced offline spam blocking, regional phone number lookups, and a built-in dialer.
 
