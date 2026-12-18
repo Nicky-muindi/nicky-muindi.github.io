@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caller ID & Spam Blocker - Protect Your Privacy</title>
+    <style>
+        :root {
+            --primary: #0EA5E9;
+            --primary-dark: #0284C7;
+            --background-start: #F1F5F9;
+            --background-end: #FEF3C7;
+            --text-dark: #0F172A;
+            --text-muted: #64748B;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, var(--background-start), var(--background-end));
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+        }
+
+        .logo {
+            width: 96px;
+            height: 96px;
+            border-radius: 24px;
+            box-shadow: 0 10px 25px rgba(14, 165, 233, 0.3);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+        }
+
+        h1 span {
+            color: var(--primary);
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            padding: 32px;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .cta-section {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            font-weight: 700;
+            padding: 14px 32px;
+            border-radius: 30px;
+            text-decoration: none;
+            box-shadow: 0 8px 20px rgba(14, 165, 233, 0.4);
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background: var(--primary-dark);
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.5);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="../app/src/main/ic_launcher-playstore.png" alt="App Logo" class="logo">
+        <h1>Caller ID & <span>Spam Blocker</span></h1>
+        <p class="subtitle">Take back control of your phone. Identify unknown callers instantly and block spam effortlessly.</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h3>🚫 Real-Time Spam Blocking</h3>
+            <p>Automatically screen incoming calls and block telemarketers, scammers, and unwanted unknown numbers before your phone even rings.</p>
+        </div>
+        <div class="card">
+            <h3>🌍 Global Number Lookup</h3>
+            <p>Triangulate telecom regions, lookup international dialing codes, and inspect carrier details offline with our robust database.</p>
+        </div>
+        <div class="card">
+            <h3>🔒 Privacy First</h3>
+            <p>Your contacts and call logs stay on your device. We respect your privacy with local processing and secure database management.</p>
+        </div>
+    </div>
+
+    <div class="cta-section">
+        <a href="https://github.com/your-username/CallerIdSpamBlocker" class="btn">View on GitHub</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Caller ID & Spam Blocker. All rights reserved. | <a href="../PRIVACY_POLICY.md">Privacy Policy</a></p>
+    </footer>
+
+</body>
+</html>
